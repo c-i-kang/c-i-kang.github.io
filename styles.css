@@ -102,7 +102,7 @@ a {
   gap: 0.35rem;
 }
 
-.nav-links a {
+.nav-links a:not([hidden]) {
   display: inline-flex;
   align-items: center;
   min-height: 2.5rem;
