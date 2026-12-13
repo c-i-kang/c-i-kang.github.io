@@ -126,6 +126,10 @@ main {
 .band {
   border: 1px solid var(--border-strong);
   background: var(--surface);
+}
+
+.band,
+.education {
   scroll-margin-top: 6rem;
 }
 
@@ -166,6 +170,18 @@ main {
   text-align: center;
 }
 
+.profile-intro {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.profile-heading {
+  font: 700 clamp(1.25rem, 1.8vw, 1.5rem)/1.12 var(--font-serif);
+  letter-spacing: -0.023em;
+}
+
 .profile-photo {
   display: block;
   width: clamp(11rem, 20vw, 14rem);
@@ -187,8 +203,20 @@ h1 {
 
 .intro {
   max-width: 47ch;
-  font-size: clamp(1.06rem, 1.7vw, 1.22rem);
+  font-size: clamp(1rem, 1.2vw, 1.075rem);
   line-height: 1.5;
+}
+
+.education {
+  width: 100%;
+  margin-top: 0.45rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  line-height: 1.45;
+}
+
+.education .profile-heading {
+  margin-bottom: 0.4rem;
 }
 
 .project,
@@ -291,7 +319,8 @@ h3 {
     font-size: 0.78rem;
   }
 
-  .band {
-    scroll-margin-top: 9rem;
+  .band,
+  .education {
+    scroll-margin-top: 7rem;
   }
 }
