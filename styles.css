@@ -173,7 +173,7 @@ h1 span {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
+  min-height: 36px;
   padding-inline: 0.7rem;
   border: 1px solid var(--link);
   font-size: 0.95rem;
