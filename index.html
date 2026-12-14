@@ -2,80 +2,61 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; style-src 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Christopher Inhyuk Kang, a mechanical engineering student at POSTECH interested in AI and robotics.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; style-src 'self'">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Christopher Inhyuk Kang, a mechanical engineering student at POSTECH interested in robotics, simulation, and AI.">
   <title>Christopher Inhyuk Kang | Engineering Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="masthead">
-    <div class="wrap masthead-inner">
-      <a class="brand-title" href="#top" aria-label="Christopher Inhyuk Kang home">Christopher Inhyuk Kang</a>
-      <nav class="nav-links" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#work" hidden>Projects</a>
-        <a href="#experience" hidden>Experience</a>
-        <a href="#notes">Notes</a>
-      </nav>
-    </div>
+  <header class="masthead wrap">
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#notes">Notes</a>
+    </nav>
   </header>
 
-  <main id="main" class="wrap" tabindex="-1">
-    <section id="about" class="band" aria-labelledby="about-title">
-      <div class="profile">
-        <div class="profile-name">
-          <img class="profile-photo" src="assets/profile-photo.jpg" width="2400" height="2400" alt="Portrait of Christopher Inhyuk Kang outdoors at dusk.">
-          <h1 id="page-title">Christopher Inhyuk Kang</h1>
-        </div>
-        <div class="profile-intro">
-          <h2 class="profile-heading" id="about-title">About</h2>
-          <p class="intro">I'm a mechanical engineering student at POSTECH with interests in AI and robotics, particularly agentic coding and physical AI. I'm actively exploring these areas by experimenting with different ideas. I use this site to share what I learn and how my understanding develops.</p>
-          <section class="education" id="education" aria-labelledby="education-title">
-            <h3 class="profile-heading" id="education-title">Education</h3>
-            <p><strong>POSTECH</strong></p>
-            <p>Mechanical Engineering</p>
-          </section>
-        </div>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="profile hero" id="about" aria-labelledby="page-title" data-enter>
+      <div class="profile-intro">
+        <h1 id="page-title"><span>Christopher</span> <span>Inhyuk Kang</span></h1>
+        <p>I'm a mechanical engineering student at POSTECH with interests in AI and robotics, particularly agentic coding and physical AI. I'm actively exploring these areas by experimenting with different ideas. I use this site to share what I learn and how my understanding develops.</p>
       </div>
+      <img class="portrait" src="assets/portrait-480.jpg"
+           srcset="assets/portrait-320.jpg 320w, assets/portrait-400.jpg 400w, assets/portrait-480.jpg 480w, assets/portrait-640.jpg 640w, assets/portrait-800.jpg 800w, assets/portrait-960.jpg 960w"
+           sizes="(max-width: 30rem) calc(100vw - 2 * clamp(1.25rem, 6vw, 4rem)), (max-width: 54rem) 28rem, clamp(18rem, 36vw, 27rem)"
+           width="480" height="480" fetchpriority="high"
+           alt="Portrait of Christopher Inhyuk Kang outdoors at dusk.">
+      <section class="education" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <p><strong>POSTECH</strong><span>Mechanical Engineering</span></p>
+      </section>
     </section>
 
-    <section id="work" class="band" aria-labelledby="work-title" hidden>
-      <header class="band-head">
-        <h2 class="band-title" id="work-title">Projects</h2>
-      </header>
-      <div class="section-body">
-        <p class="empty-state">No projects published yet.</p>
-      </div>
+    <section class="section-row" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Projects</h2>
+      <p>No projects published yet.</p>
     </section>
 
-    <section id="experience" class="band" aria-labelledby="experience-title" hidden>
-      <header class="band-head">
-        <h2 class="band-title" id="experience-title">Experience</h2>
-      </header>
-      <div class="section-body">
-        <p class="empty-state">No experience entries yet.</p>
-      </div>
+    <section class="section-row" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <p>No experience entries yet.</p>
     </section>
 
-    <section id="notes" class="band" aria-labelledby="notes-title">
-      <header class="band-head">
-        <h2 class="band-title" id="notes-title">Learning Notes</h2>
-      </header>
-      <div class="section-body">
-        <p>What I'm learning about AI and robotics.</p>
-        <div class="note-list">
-          <p class="empty-state">No notes published yet.</p>
-        </div>
+    <section class="section-row" id="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Learning notes</h2>
+      <div class="note-list">
+        <p>No notes published yet.</p>
       </div>
     </section>
   </main>
 
   <footer class="wrap site-footer">
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <a href="#top">Back to top</a>
   </footer>
 </body>
 </html>
