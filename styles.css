@@ -89,7 +89,7 @@ a:focus-visible {
   grid-template-columns: minmax(0, 1fr) clamp(18rem, 36vw, 27rem);
   grid-template-areas:
     "intro portrait"
-    "education portrait";
+    "details portrait";
   column-gap: clamp(2.5rem, 7vw, 7rem);
   row-gap: 1.8rem;
   align-items: start;
@@ -134,8 +134,11 @@ h1 span {
   background: var(--selection);
 }
 
+.profile-details {
+  grid-area: details;
+}
+
 .education {
-  grid-area: education;
   display: grid;
   grid-template-columns: minmax(6.3rem, 0.38fr) minmax(0, 1fr);
   align-items: baseline;
@@ -157,6 +160,25 @@ h1 span {
 .education span,
 .section-row p {
   color: var(--muted);
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.15rem;
+}
+
+.contact-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-inline: 0.7rem;
+  border: 1px solid var(--link);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
 }
 
 .section-row {
@@ -183,7 +205,7 @@ h1 span {
 @media (max-width: 54rem) {
   .profile {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "intro" "portrait" "education";
+    grid-template-areas: "intro" "portrait" "details";
     row-gap: 1.45rem;
   }
 
@@ -191,7 +213,7 @@ h1 span {
     max-width: 28rem;
   }
 
-  .education {
+  .profile-details {
     max-width: 28rem;
   }
 
@@ -223,6 +245,10 @@ h1 span {
 }
 
 @media (hover: hover) {
+  .contact-links a:hover {
+    background-color: var(--selection);
+  }
+
   .masthead a:hover,
   .site-footer a:hover {
     text-decoration-thickness: 2px;
